@@ -1,0 +1,72 @@
+# Python bytecode e caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Pastas de build/distribuição
+build/
+dist/
+*.egg-info/
+.wheels/
+*.egg
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# UV-specific files
+.uvlock          # Arquivo de lock gerado pelo UV (equivalente ao poetry.lock ou pdm.lock)
+.uv/             # Cache interno do UV (se existir)
+
+# Bancos de dados e dados locais
+data/
+!.data/.gitkeep  # Permite um .gitkeep caso você queira manter a pasta vazia no repo
+
+# ChromaDB (banco vetorial persistente)
+data/chroma/
+chroma/
+
+# SQLite (histórico de conversas)
+data/sql/
+sql.db
+*.db
+
+# Streamlit cache
+.streamlit/
+streamlit_config.toml
+
+# Arquivos de configuração sensíveis
+.env
+.env.local
+.env.*.local
+
+# Arquivos de IDE/editors
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# Logs e temporários
+*.log
+*.tmp
+temp/
+tmp/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Outros
+*.bak
+*.swp
+*~
